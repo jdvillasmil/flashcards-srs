@@ -1,0 +1,13 @@
+{
+  "appName": "Flashcards SRS",
+  "version": 1,
+  "hotkeys": {
+    "toggleFlip": "Space",
+    "next": "ArrowRight",
+    "prev": "ArrowLeft",
+    "closeModal": "Escape",
+    "gradeGood": "KeyG",
+    "gradeHard": "KeyH",
+    "gradeAgain": "KeyA"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "flashcards-srs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open src/App/index.html",
+    "preview": "vite preview",
+    "build": "echo \"build estatico (no bundling) - puedes usar vite build si luego agregas entry formal\" && exit 0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
